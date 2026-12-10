@@ -1,0 +1,24 @@
+.hero-note {
+  position: absolute;
+  z-index: 4;
+  top: clamp(105px, 17%, 210px);
+  right: clamp(62px, 7vw, 190px);
+  width: clamp(260px, 22vw, 385px);
+  padding: 2px 0 0 23px;
+  border-left: 1px solid rgba(201, 168, 106, .9);
+  color: #fff8f8;
+  text-shadow: 0 2px 18px rgba(13, 5, 21, .9);
+  pointer-events: none;
+}
+.hero-note-rule { display: block; width: 42px; height: 1px; background: #d7b777; margin-bottom: 25px; }
+.hero-note-kicker { margin: 0 0 12px; color: #ead1a0; font: 600 11px/1.4 var(--sans); letter-spacing: .19em; text-transform: uppercase; }
+.hero-note-quote { margin: 0 0 16px; font: 400 clamp(36px, 3.2vw, 62px)/.98 var(--serif); letter-spacing: -.025em; }
+.hero-note-credit { color: #e8d9e8; font: 500 11px/1.5 var(--sans); letter-spacing: .08em; text-transform: uppercase; }
+@media (max-width: 1050px) { .hero-note { display: none; } }
+@media (min-width: 1800px) {
+  .hero-note { top: 16%; right: 9%; width: min(21vw, 650px); padding-left: 32px; }
+  .hero-note-rule { width: 65px; margin-bottom: 36px; }
+  .hero-note-kicker { font-size: 15px; margin-bottom: 22px; }
+  .hero-note-quote { font-size: clamp(64px, 3.2vw, 94px); margin-bottom: 24px; }
+  .hero-note-credit { font-size: 14px; }
+}
